@@ -1,0 +1,31 @@
+{
+  "feature_cols": [
+    "Tasks",
+    "HI_Count",
+    "LO_Count",
+    "HI_Ratio",
+    "SetUtil",
+    "SetUtilHI",
+    "SetUtilLO",
+    "C_mean",
+    "C_max",
+    "C_min",
+    "T_mean",
+    "T_min",
+    "T_max",
+    "D_mean",
+    "D_min",
+    "D_max",
+    "U_mean",
+    "U_max",
+    "U_min",
+    "Slack_mean",
+    "Slack_min",
+    "Slack_max"
+  ],
+  "label": "Mode",
+  "train_size": 750,
+  "test_size": 250,
+  "accuracy": 0.816,
+  "macro_f1": 0.7434390009606148
+}
